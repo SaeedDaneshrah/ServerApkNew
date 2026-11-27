@@ -5,8 +5,8 @@ const app = express()
 app.use(bodyParser.json());
 const server = http.createServer(app);
 const wss = new socket.Server({server});
-const chatId = '9058757106'
-const token = '9058757106:AAGStLh0RjRxwkOFjgzRZeSNOgRyTUZYZv0'
+const chatId = ''
+const token = ''
 const serverAddr = ''
 const bot = new TelegramBot(token, {polling: true});
 
